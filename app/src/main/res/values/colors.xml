@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_background">#1A5276</color>
+    <color name="mediterranean_blue">#2A7FAA</color>
+    <color name="deep_blue">#1A5276</color>
+    <color name="terracotta">#D4845A</color>
+    <color name="sand">#E8D5B7</color>
+    <color name="white">#FFFFFF</color>
+</resources>
